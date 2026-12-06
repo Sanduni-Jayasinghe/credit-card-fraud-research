@@ -1,28 +1,34 @@
-# Credit Card Fraud Detection — Research Dashboard
-
 ## Run locally
 
 1. Install Python 3.10 or newer.
-2. Open a terminal in this project folder.
-3. Create and activate a virtual environment (recommended):
+2. Open Command Prompt (CMD) in the project folder.
+3. Create a virtual environment:
 
-   **Windows**
-   ```powershell
+   ```cmd
    py -m venv .venv
-   .venv\Scripts\activate
    ```
 
-4. Install dependencies:
-   ```bash
+4. Activate the virtual environment:
+
+   ```cmd
+   .venv\Scripts\activate.bat
+   ```
+
+5. Install the required dependencies:
+
+   ```cmd
    pip install -r requirements.txt
    ```
 
-5. Start Streamlit:
-   ```bash
+6. Run the Streamlit dashboard:
+
+   ```cmd
    streamlit run app.py
    ```
 
-Streamlit will print a local URL, normally http://localhost:8501.
+7. Open the local URL printed in CMD, normally:
+
+   http://localhost:8501
 
 ## Deploy with GitHub + Streamlit Community Cloud
 
